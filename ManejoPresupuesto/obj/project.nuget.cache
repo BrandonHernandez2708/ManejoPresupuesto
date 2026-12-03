@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "vQTo2B7fXWI=",
+  "dgSpecHash": "g7ocUqOQ7Ho=",
   "success": true,
-  "projectFilePath": "C:\\Users\\USER\\source\\repos\\Aprende-ASP-NET-Core-MVC-Haciendo-Proyectos\\ASP.NET Core 9\\Proyecto 2 - Manejo Presupuesto - Los Otros CRUDs\\Fin\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
+  "projectFilePath": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\USER\\.nuget\\packages\\automapper\\14.0.0\\automapper.14.0.0.nupkg.sha512",
     "C:\\Users\\USER\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
@@ -47,9 +47,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "El paquete \"AutoMapper\" 14.0.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh",
-      "projectPath": "C:\\Users\\USER\\source\\repos\\Aprende-ASP-NET-Core-MVC-Haciendo-Proyectos\\ASP.NET Core 9\\Proyecto 2 - Manejo Presupuesto - Los Otros CRUDs\\Fin\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
+      "projectPath": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\USER\\source\\repos\\Aprende-ASP-NET-Core-MVC-Haciendo-Proyectos\\ASP.NET Core 9\\Proyecto 2 - Manejo Presupuesto - Los Otros CRUDs\\Fin\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
+      "filePath": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
         "net9.0"
@@ -59,9 +59,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "El paquete \"AutoMapper\" 14.0.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-gpwp-5797-mjff",
-      "projectPath": "C:\\Users\\USER\\source\\repos\\Aprende-ASP-NET-Core-MVC-Haciendo-Proyectos\\ASP.NET Core 9\\Proyecto 2 - Manejo Presupuesto - Los Otros CRUDs\\Fin\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
+      "projectPath": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\USER\\source\\repos\\Aprende-ASP-NET-Core-MVC-Haciendo-Proyectos\\ASP.NET Core 9\\Proyecto 2 - Manejo Presupuesto - Los Otros CRUDs\\Fin\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
+      "filePath": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
         "net9.0"
@@ -71,9 +71,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "El paquete \"AutoMapper\" 14.0.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
-      "projectPath": "C:\\Users\\USER\\source\\repos\\Aprende-ASP-NET-Core-MVC-Haciendo-Proyectos\\ASP.NET Core 9\\Proyecto 2 - Manejo Presupuesto - Los Otros CRUDs\\Fin\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
+      "projectPath": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\USER\\source\\repos\\Aprende-ASP-NET-Core-MVC-Haciendo-Proyectos\\ASP.NET Core 9\\Proyecto 2 - Manejo Presupuesto - Los Otros CRUDs\\Fin\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
+      "filePath": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\ManejoPresupuesto.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
         "net9.0"

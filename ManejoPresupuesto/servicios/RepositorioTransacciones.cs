@@ -9,6 +9,7 @@ namespace ManejoPresupuesto.Servicios
         Task Actualizar(Transaccion transaccion, decimal montoAnterior, int cuentaAnterior);
         Task Borrar(int id);
         Task Crear(Transaccion transaccion);
+        Task<IEnumerable<Transaccion>> ObtenerPorCuentaId(ObtenerTransaccionesPorCuenta modelo);
         Task<Transaccion> ObtenerPorId(int id, int usuarioId);
     }
 
@@ -37,6 +38,19 @@ namespace ManejoPresupuesto.Servicios
                 commandType: System.Data.CommandType.StoredProcedure);
 
             transaccion.Id = id;
+        }
+        public async Task<IEnumerable<Transaccion>> ObtenerPorCuentaId(ObtenerTransaccionesPorCuenta modelo)
+        {
+            using var connection = new SqlConnection(connectionString);
+            return await connection.QueryAsync<Transaccion>(@"
+           SELECT T.id,T.monto,T.FechaTransaccion,C.nombre as categoria,cu.nombre as cuenta, C.TipoOperacionId
+FROM Transacciones T
+            INNER JOIN Categorias C
+            ON C.Id = T.CategoriaId
+            INNER JOIN Cuentas cu
+            ON cu.Id = T.CuentaId
+            WHERE T.CuentaId = @CuentaId AND T.UsuarioId = @UsuarioId
+            AND T.FechaTransaccion BETWEEN @FechaInicio AND @FechaFin", modelo);
         }
 
         public async Task Actualizar(Transaccion transaccion, decimal montoAnterior,
