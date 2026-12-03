@@ -1,13 +1,16 @@
 ﻿@model CuentaCreacionViewModel
 
 @{
-		ViewData["Title"] = "Editar Cuenta";
+    ViewData["Title"] = "Editar Cuenta";
 }
-<form asp-controller="Cuentas" asp-action="Editar" method="post"> 
-    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
 
+<h1>Editar cuenta: @Model.Nombre</h1>
+
+
+<form asp-action="Editar">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <input type="hidden" asp-for="Id" />
     <div class="mb-3">
-	<input type="hidden" asp-for="Id" />
         <label asp-for="Nombre" class="form-label"></label>
         <input asp-for="Nombre" class="form-control" />
         <span asp-validation-for="Nombre" class="text-danger"></span>
@@ -34,3 +37,7 @@
     <button type="submit" class="btn btn-primary">Enviar</button>
     <a class="btn btn-secondary" asp-action="Index">Cancelar</a>
 </form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

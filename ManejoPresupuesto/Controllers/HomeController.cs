@@ -1,6 +1,6 @@
-using System.Diagnostics;
-using ManejoPresupuesto.Models;
+﻿using ManejoPresupuesto.Models;
 using Microsoft.AspNetCore.Mvc;
+using System.Diagnostics;
 
 namespace ManejoPresupuesto.Controllers
 {
@@ -22,6 +22,7 @@ namespace ManejoPresupuesto.Controllers
         {
             return View();
         }
+
         public IActionResult NoEncontrado()
         {
             return View();

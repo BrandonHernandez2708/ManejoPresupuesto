@@ -2,7 +2,7 @@
 using ManejoPresupuesto.Models;
 using Microsoft.Data.SqlClient;
 
-namespace ManejoPresupuesto.servicios
+namespace ManejoPresupuesto.Servicios
 {
     public interface IRepositorioTiposCuentas
     {
@@ -15,7 +15,7 @@ namespace ManejoPresupuesto.servicios
         Task Ordenar(IEnumerable<TipoCuenta> tipoCuentasOrdenados);
     }
 
-    public class RepositorioTiposCuentas : IRepositorioTiposCuentas
+    public class RepositorioTiposCuentas: IRepositorioTiposCuentas
     {
 
         private readonly string connectionString;
@@ -30,11 +30,8 @@ namespace ManejoPresupuesto.servicios
             using var connection = new SqlConnection(connectionString);
             var id = await connection.QuerySingleAsync<int>
                                                 ("TiposCuentas_Insertar",
-                                                new
-                                                {
-                                                    usuarioId = tipoCuenta.UsuarioId,
-                                                    nombre = tipoCuenta.Nombre
-                                                },
+                                                new {usuarioId = tipoCuenta.UsuarioId,
+                                                nombre = tipoCuenta.Nombre},
                                                 commandType: System.Data.CommandType.StoredProcedure);
             tipoCuenta.Id = id;
         }
@@ -45,8 +42,8 @@ namespace ManejoPresupuesto.servicios
             var existe = await connection.QueryFirstOrDefaultAsync<int>(
                                     @"SELECT 1
                                     FROM TiposCuentas
-                                    WHERE Nombre = @Nombre AND UsuarioId = @UsuarioId;",
-                                    new { nombre, usuarioId });
+                                    WHERE Nombre = @Nombre AND UsuarioId = @UsuarioId;", 
+                                    new {nombre, usuarioId});
             return existe == 1;
         }
 
