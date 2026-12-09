@@ -3,32 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\views\\transacciones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\views\\transacciones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\views\\cuentas\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\views\\cuentas\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\models\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\models\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\views\\shared\\_reportetransaccionesdetallada.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\views\\shared\\_reportetransaccionesdetallada.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\views\\cuentas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\views\\cuentas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\views\\cuentas\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\views\\cuentas\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\controllers\\transaccionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\controllers\\transaccionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\controllers\\cuentascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\controllers\\cuentascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\models\\obtenertransaccionesporcuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\models\\obtenertransaccionesporcuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\models\\reportetransaccionesdetalladas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\models\\reportetransaccionesdetalladas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\servicios\\repositoriotransacciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\servicios\\repositoriotransacciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|c:\\users\\user\\source\\repos\\manejopresupuesto\\manejopresupuesto\\models\\parametroobtenertransaccionesporusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F67686F-F811-4F3C-AFF6-DCF392EA8783}|ManejoPresupuesto\\ManejoPresupuesto.csproj|solutionrelative:manejopresupuesto\\models\\parametroobtenertransaccionesporusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,101 +50,136 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Cuentas\\Index.cshtml",
-              "RelativeDocumentMoniker": "ManejoPresupuesto\\Views\\Cuentas\\Index.cshtml",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Cuentas\\Index.cshtml",
-              "RelativeToolTip": "ManejoPresupuesto\\Views\\Cuentas\\Index.cshtml",
-              "ViewState": "AgIAADMAAAAAAAAAAAAAAEIAAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-03T19:20:25.954Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Detalle.cshtml",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Cuentas\\Detalle.cshtml",
-              "RelativeDocumentMoniker": "ManejoPresupuesto\\Views\\Cuentas\\Detalle.cshtml",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Cuentas\\Detalle.cshtml*",
-              "RelativeToolTip": "ManejoPresupuesto\\Views\\Cuentas\\Detalle.cshtml*",
-              "ViewState": "AgIAACwAAAAAAAAAAAAkwEIAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-03T19:19:14.631Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CuentasController.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Controllers\\CuentasController.cs",
-              "RelativeDocumentMoniker": "ManejoPresupuesto\\Controllers\\CuentasController.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Controllers\\CuentasController.cs",
-              "RelativeToolTip": "ManejoPresupuesto\\Controllers\\CuentasController.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAAmwEQAAAAjAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Program.cs",
+              "RelativeDocumentMoniker": "ManejoPresupuesto\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Program.cs",
+              "RelativeToolTip": "ManejoPresupuesto\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAWwCMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T19:11:04.511Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ReporteTransaccionesDetalladas.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Models\\ReporteTransaccionesDetalladas.cs",
-              "RelativeDocumentMoniker": "ManejoPresupuesto\\Models\\ReporteTransaccionesDetalladas.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Models\\ReporteTransaccionesDetalladas.cs",
-              "RelativeToolTip": "ManejoPresupuesto\\Models\\ReporteTransaccionesDetalladas.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T19:02:59.133Z",
+              "WhenOpened": "2026-12-09T01:58:44.35Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Transaccion.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Models\\Transaccion.cs",
-              "RelativeDocumentMoniker": "ManejoPresupuesto\\Models\\Transaccion.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Models\\Transaccion.cs",
-              "RelativeToolTip": "ManejoPresupuesto\\Models\\Transaccion.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAUwBcAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T18:59:08.59Z",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ManejoPresupuesto\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "ManejoPresupuesto\\Views\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T01:57:39.59Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "RepositorioTransacciones.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Servicios\\RepositorioTransacciones.cs",
-              "RelativeDocumentMoniker": "ManejoPresupuesto\\Servicios\\RepositorioTransacciones.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Servicios\\RepositorioTransacciones.cs",
-              "RelativeToolTip": "ManejoPresupuesto\\Servicios\\RepositorioTransacciones.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAqwDUAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T18:55:19.687Z",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Transacciones\\Index.cshtml",
+              "RelativeDocumentMoniker": "ManejoPresupuesto\\Views\\Transacciones\\Index.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Transacciones\\Index.cshtml*",
+              "RelativeToolTip": "ManejoPresupuesto\\Views\\Transacciones\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T01:56:50.968Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ObtenerTransaccionesPorCuenta.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Models\\ObtenerTransaccionesPorCuenta.cs",
-              "RelativeDocumentMoniker": "ManejoPresupuesto\\Models\\ObtenerTransaccionesPorCuenta.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Models\\ObtenerTransaccionesPorCuenta.cs",
-              "RelativeToolTip": "ManejoPresupuesto\\Models\\ObtenerTransaccionesPorCuenta.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Title": "_ReporteTransaccionesDetallada.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Shared\\_ReporteTransaccionesDetallada.cshtml",
+              "RelativeDocumentMoniker": "ManejoPresupuesto\\Views\\Shared\\_ReporteTransaccionesDetallada.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Shared\\_ReporteTransaccionesDetallada.cshtml*",
+              "RelativeToolTip": "ManejoPresupuesto\\Views\\Shared\\_ReporteTransaccionesDetallada.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T01:55:09.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Cuentas\\Detalle.cshtml",
+              "RelativeDocumentMoniker": "ManejoPresupuesto\\Views\\Cuentas\\Detalle.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Cuentas\\Detalle.cshtml",
+              "RelativeToolTip": "ManejoPresupuesto\\Views\\Cuentas\\Detalle.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T01:53:53.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Cuentas\\Editar.cshtml",
+              "RelativeDocumentMoniker": "ManejoPresupuesto\\Views\\Cuentas\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Views\\Cuentas\\Editar.cshtml",
+              "RelativeToolTip": "ManejoPresupuesto\\Views\\Cuentas\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T01:53:52.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CuentasController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Controllers\\CuentasController.cs",
+              "RelativeDocumentMoniker": "ManejoPresupuesto\\Controllers\\CuentasController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Controllers\\CuentasController.cs",
+              "RelativeToolTip": "ManejoPresupuesto\\Controllers\\CuentasController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAWwFcAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T18:54:19.12Z",
+              "WhenOpened": "2026-12-09T01:47:15.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransaccionesController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Controllers\\TransaccionesController.cs",
+              "RelativeDocumentMoniker": "ManejoPresupuesto\\Controllers\\TransaccionesController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Controllers\\TransaccionesController.cs",
+              "RelativeToolTip": "ManejoPresupuesto\\Controllers\\TransaccionesController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAmwE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T01:46:15.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RepositorioTransacciones.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Servicios\\RepositorioTransacciones.cs",
+              "RelativeDocumentMoniker": "ManejoPresupuesto\\Servicios\\RepositorioTransacciones.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Servicios\\RepositorioTransacciones.cs*",
+              "RelativeToolTip": "ManejoPresupuesto\\Servicios\\RepositorioTransacciones.cs*",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwDoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T01:43:41.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ParametroObtenerTransaccionesPorUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Models\\ParametroObtenerTransaccionesPorUsuario.cs",
+              "RelativeDocumentMoniker": "ManejoPresupuesto\\Models\\ParametroObtenerTransaccionesPorUsuario.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManejoPresupuesto\\ManejoPresupuesto\\Models\\ParametroObtenerTransaccionesPorUsuario.cs*",
+              "RelativeToolTip": "ManejoPresupuesto\\Models\\ParametroObtenerTransaccionesPorUsuario.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T01:43:14.99Z",
               "EditorCaption": ""
             }
           ]
