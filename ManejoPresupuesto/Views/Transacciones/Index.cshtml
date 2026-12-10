@@ -3,5 +3,8 @@
     ViewData["Title"] = "Reporte Diario";
 }
 
-
+<partial name="_Submenu" model="SubMenuTransacciones.Diario" />
+<div>
+    <a asp-action="crear" class="btn btn-primary">Crear una nueva transaccion </a>
+</div>
 <partial name="_ReporteTransaccionesDetallada" model="Model" />
