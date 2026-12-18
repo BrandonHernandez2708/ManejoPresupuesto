@@ -5,6 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.Identity.Client;
 using System.Reflection;
+using System.Threading.Tasks;
 
 namespace ManejoPresupuesto.Controllers
 {
@@ -46,11 +47,101 @@ namespace ManejoPresupuesto.Controllers
             var usuarioId = servicioUsuarios.ObtenerUsuarioId();
             IEnumerable<ResultadoObtenerPorSemanacs> 
             transaccionesPorSemana = await servicioReportes.ObtenerReporteSemanal(usuarioId, mes, año, ViewBag);
-            return View();
+            var agrupado = transaccionesPorSemana.GroupBy(x => x.Semana)
+                .Select(x => new ResultadoObtenerPorSemanacs
+                {
+                    Semana = x.Key,
+                   Ingresos = x.Where(x => x.TipoOperacionId == TipoOperacion.Ingreso).Select(x => x.Monto).FirstOrDefault(),
+                   Gastos = x.Where(x => x.TipoOperacionId == TipoOperacion.Gasto).Select(x => x.Monto).FirstOrDefault()
+
+                }).ToList();    
+            if (año == 0 || mes == 0)
+            {
+                var hoy = DateTime.Today;
+                año = hoy.Year;
+                mes = hoy.Month;
+
+            }
+                var fechaReferencia = new DateTime(año, mes, 1);
+            var diasDelMes = Enumerable.Range(1, fechaReferencia.AddMonths(1).AddDays(-1).Day);
+            var diasSegmentados = diasDelMes.Chunk(7).ToList();
+            for (int i = 0; i < diasSegmentados.Count; i++)
+            {
+                var semana = i + 1;
+                var fechaInicio = new DateTime(año, mes, diasSegmentados[i].First());
+                var fechafin = new DateTime(año, mes, diasSegmentados[i].Last());
+                var grupoSemana = agrupado.FirstOrDefault(x => x.Semana == semana);
+                if (grupoSemana is null)
+                {
+                    agrupado.Add(new ResultadoObtenerPorSemanacs
+                    {
+                        Semana = semana,
+                        Ingresos = 0,
+                        Gastos = 0,
+                        FechaInicio = fechaInicio,
+                        FechaFin = fechafin
+                    });
+                }
+                else
+                {
+                    grupoSemana.FechaInicio = fechaInicio;
+                    grupoSemana.FechaFin = fechafin;
+                }
+            
+            } 
+            agrupado = agrupado.OrderByDescending(x => x.Semana).ToList();
+            var modelo = new ReporteSemanalViewModel();
+            modelo.TransaccionesPorSemana = agrupado;
+            modelo.FechaReferencia = fechaReferencia;
+
+            return View(modelo);
         }
-        public IActionResult Mensual()
+        public async Task<IActionResult> Mensual(int año)
         {
-            return View();
+            var usuarioId = servicioUsuarios.ObtenerUsuarioId();
+            if (año == 0)
+            {
+                año = DateTime.Today.Year;
+            }
+
+            var transaccionesPorMes = await repositorioTransacciones.ObtenerPorMes(usuarioId, año);
+
+            var transaccionesAgrupadas = transaccionesPorMes
+                .GroupBy(t => t.Mes)
+                .Select(g => new ResultadoObtenerPorMes
+                {
+                    Mes = g.Key,
+                    Ingreso = g.Where(t => t.TipoOperacion == TipoOperacion.Ingreso).Sum(t => t.Monto),
+                    Gasto = g.Where(t => t.TipoOperacion == TipoOperacion.Gasto).Sum(t => t.Monto)
+                })
+                .ToList();
+
+            for (int mes = 1; mes <= 12; mes++)
+            {
+                var fechaReferencia = new DateTime(año, mes, 1);
+                var transaccionMes = transaccionesAgrupadas.FirstOrDefault(t => t.Mes == mes);
+
+                if (transaccionMes is null)
+                {
+                    transaccionesAgrupadas.Add(new ResultadoObtenerPorMes
+                    {
+                        Mes = mes,
+                        FechaReferencia = fechaReferencia
+                    });
+                }
+                else
+                {
+                    transaccionMes.FechaReferencia = fechaReferencia;
+                }
+            }
+
+            var modelo = new ReporteMensualViewModel
+            {
+                Año = año,
+                TransaccionesPorMes = transaccionesAgrupadas.OrderByDescending(t => t.Mes).ToList()
+            };
+
+            return View(modelo);
         }
         public IActionResult ExcelReporte()
         {

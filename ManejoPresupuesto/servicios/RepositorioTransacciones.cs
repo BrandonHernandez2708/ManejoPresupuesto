@@ -12,6 +12,7 @@ namespace ManejoPresupuesto.Servicios
         Task Crear(Transaccion transaccion);
         Task<IEnumerable<Transaccion>> ObtenerPorCuentaId(ObtenerTransaccionesPorCuenta modelo);
         Task<Transaccion> ObtenerPorId(int id, int usuarioId);
+        Task<IEnumerable<ResultadoObtenerPorMes>> ObtenerPorMes(int usuarioId, int año);
         Task<IEnumerable<ResultadoObtenerPorSemanacs>> ObtenerPorSemana(ParametroObtenerTransaccionesPorUsuario modelo);
         Task<IEnumerable<Transaccion>> ObtenerPorUsuarioId(ParametroObtenerTransaccionesPorUsuario modelo);
     }
@@ -113,6 +114,20 @@ FROM Transacciones T
         GROUP BY datediff(d, @fechaInicio, FechaTransaccion) / 7, cat.TipoOperacionId
             ", modelo);
            
+        }
+        public async Task<IEnumerable<ResultadoObtenerPorMes>> ObtenerPorMes(int usuarioId, int año)
+        {
+            using var connection = new SqlConnection(connectionString);
+            return await connection.QueryAsync<ResultadoObtenerPorMes>(
+                @"SELECT MONTH(t.FechaTransaccion) AS Mes,
+                 SUM(t.Monto) AS Monto,
+                 cat.TipoOperacionId AS TipoOperacion
+          FROM Transacciones t
+          INNER JOIN Categorias cat ON cat.Id = t.CategoriaId
+          WHERE t.UsuarioId = @usuarioId
+            AND YEAR(t.FechaTransaccion) = @año
+          GROUP BY MONTH(t.FechaTransaccion), cat.TipoOperacionId",
+                new { usuarioId, año });
         }
         public async Task Borrar(int id)
         {

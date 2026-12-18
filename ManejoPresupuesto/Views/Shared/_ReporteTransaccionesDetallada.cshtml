@@ -1,4 +1,12 @@
 ﻿@model ReporteTransaccionesDetalladas
+@{
+    var resumenMontos = new ResumenMontosViewModel
+    {
+        Ingresos = Model.TransaccionesAgrupadas.Sum(x => x.BalanceDepositos),
+        Gastos = Model.TransaccionesAgrupadas.Sum(x => x.BalanceRetiros),
+        Total = Model.Total
+    };
+}
 <h4>
     <a asp-route-mes="@ViewBag.mesAnterior" asp-route-año="@ViewBag.añoAnterior"
        class="btn btn-secondary"><i class="bi-chevron-left"></i></a>
@@ -7,33 +15,8 @@
        class="btn btn-secondary"><i class="bi-chevron-right"></i></a>
 
 </h4>
-
-<div class="contenedor-totales mb-3">
-    <div>
-        <div>
-            <strong>Ingresos</strong>
-        </div>
-        <div class="activo">
-            @Model.BalanceDepositos.ToString("N")
-        </div>
-    </div>
-    <div>
-        <div>
-            <strong>Gastos</strong>
-        </div>
-        <div class="pasivo">
-            @Model.BalanceRetiros.ToString("N")
-        </div>
-    </div>
-    <div>
-        <div>
-            <strong>Total</strong>
-        </div>
-
-        @Model.Total.ToString("N")
-
-    </div>
-</div>
+<partial name="_NavegarPorMeses" model="@Model.FechaInicio" />
+<partial name="_ResumenMontos" model="@resumenMontos" />
 @if (Model.TransaccionesAgrupadas.Count() == 0)
 {
     <h5>No hay datos para mostrar</h5>
